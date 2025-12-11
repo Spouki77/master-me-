@@ -1,0 +1,209 @@
+{
+  "users": [
+    {
+      "id": "10f17e19-a438-404e-ab75-4cd06e3dbf8d",
+      "email": "spoukim@gmail.com",
+      "password": "$2b$10$XJc7VP6v76dpe4DSuvMxHekQ2qIiSfLx5E.G3CTArD8GC49SMVJY2",
+      "name": "spouki",
+      "role": "admin",
+      "createdAt": "2025-11-28T21:23:25.778Z"
+    },
+    {
+      "id": "9197d5b1-b604-4d1c-8a8b-52f745573f2e",
+      "email": "iyad@gmail.com",
+      "password": "$2b$10$QNyQL6OFgU/663tFZRftgucurLevNtdFexYfGLphDgUycEg3t4jPS",
+      "name": "iyad",
+      "role": "student",
+      "createdAt": "2025-11-30T23:00:28.842Z"
+    },
+    {
+      "id": "fa986cc6-31a3-4bbb-b2d6-9bfdb101e2a0",
+      "email": "sarah.smith@mastermed.com",
+      "password": "$2b$10$ptGETaidnOVS9uupn8VC8uuQ7z.WNamuJdyrUsOwPtSsWP15aGN1y",
+      "name": "Dr. Sarah Smith",
+      "role": "teacher",
+      "createdAt": "2025-11-30T23:30:26.297Z",
+      "bio": "Cardiologist with 15 years of experience in clinical practice and medical education. Passionate about making complex medical concepts accessible.",
+      "skills": [
+        "Cardiology",
+        "Internal Medicine",
+        "Medical Education"
+      ],
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
+    }
+  ],
+  "modules": [
+    {
+      "id": "b5ebd4ce-ccea-4df8-b3ac-a28650f0e700",
+      "title": "Cardiology Fundamentals",
+      "description": "Master the anatomy and physiology of the human heart. This comprehensive module covers cardiac cycle, ECG interpretation, and common arrhythmias.",
+      "slug": "cardiology-fundamentals",
+      "category": "Cardiology",
+      "difficulty": "intermediate",
+      "image": "/modules/cardiology.png",
+      "chapters": [
+        {
+          "id": "f2c22d49-22ca-4e4c-ab0f-fe13124da149",
+          "title": "Anatomy & Physiology",
+          "lessons": [
+            {
+              "id": "fb7f2bda-9705-4fb5-adaf-ae0e6b2738d5",
+              "title": "Anatomy of the Heart",
+              "slug": "heart-anatomy",
+              "type": "article",
+              "content": "# Anatomy of the Heart\n\nThe heart is a muscular organ...",
+              "moduleId": "b5ebd4ce-ccea-4df8-b3ac-a28650f0e700",
+              "chapterId": "f2c22d49-22ca-4e4c-ab0f-fe13124da149"
+            },
+            {
+              "id": "655cad3f-fe69-4714-ba45-d54226d4490b",
+              "title": "The Cardiac Cycle",
+              "slug": "cardiac-cycle",
+              "type": "video",
+              "content": "https://www.youtube.com/embed/5tUWOF6wEnk",
+              "moduleId": "b5ebd4ce-ccea-4df8-b3ac-a28650f0e700",
+              "chapterId": "f2c22d49-22ca-4e4c-ab0f-fe13124da149"
+            }
+          ]
+        },
+        {
+          "id": "f389cd8e-1705-4caf-bb94-095e55e398a5",
+          "title": "Diagnostics",
+          "lessons": [
+            {
+              "id": "c4021483-c65b-4f44-b59c-338252ab7e54",
+              "title": "ECG Basics Quiz",
+              "slug": "ecg-quiz",
+              "type": "quiz",
+              "content": "[{\"question\":\"What does the P wave represent on an ECG?\",\"options\":[\"Atrial Depolarization\",\"Ventricular Repolarization\",\"Atrial Repolarization\",\"Ventricular Depolarization\"],\"correctAnswer\":0,\"explanation\":\"The P wave represents atrial depolarization.\"}]",
+              "moduleId": "b5ebd4ce-ccea-4df8-b3ac-a28650f0e700",
+              "chapterId": "f389cd8e-1705-4caf-bb94-095e55e398a5"
+            }
+          ]
+        }
+      ],
+      "teacherId": "fa986cc6-31a3-4bbb-b2d6-9bfdb101e2a0",
+      "ratings": [
+        {
+          "userId": "mock-user-1",
+          "score": 5,
+          "comment": "Excellent course! Very clear explanations.",
+          "createdAt": "2025-11-30T23:30:26.299Z"
+        },
+        {
+          "userId": "mock-user-2",
+          "score": 4,
+          "comment": "Good content, but could use more diagrams.",
+          "createdAt": "2025-11-30T23:30:26.299Z"
+        }
+      ]
+    },
+    {
+      "id": "2508262d-a84e-4bd6-a2c5-c96a4c371be2",
+      "title": "Neurology: The Nervous System",
+      "description": "Explore the complex network of the human nervous system.",
+      "slug": "neurology-basics",
+      "category": "Neurology",
+      "difficulty": "advanced",
+      "image": "/modules/neurology.png",
+      "chapters": [
+        {
+          "id": "6aee1b98-0f19-487b-ba00-2ab4f9f19894",
+          "title": "Fundamentals",
+          "lessons": [
+            {
+              "id": "03fa8917-54cc-4436-aff4-8a5d1ff1c050",
+              "title": "Neuron Structure",
+              "slug": "neuron-structure",
+              "type": "article",
+              "content": "# Structure of a Neuron\n\nNeurons are the fundamental units...",
+              "moduleId": "2508262d-a84e-4bd6-a2c5-c96a4c371be2",
+              "chapterId": "6aee1b98-0f19-487b-ba00-2ab4f9f19894"
+            }
+          ]
+        },
+        {
+          "id": "64d4a752-8f76-454c-ad32-73011bd935a1",
+          "title": "Neurochemistry",
+          "lessons": [
+            {
+              "id": "a2ddaab0-1271-4ca6-8385-47e84603447e",
+              "title": "Neurotransmitters Quiz",
+              "slug": "neurotransmitters-quiz",
+              "type": "quiz",
+              "content": "[{\"question\":\"Which neurotransmitter is primarily associated with the reward system?\",\"options\":[\"Serotonin\",\"Dopamine\",\"GABA\",\"Acetylcholine\"],\"correctAnswer\":1,\"explanation\":\"Dopamine is the key neurotransmitter for reward and motivation.\"}]",
+              "moduleId": "2508262d-a84e-4bd6-a2c5-c96a4c371be2",
+              "chapterId": "64d4a752-8f76-454c-ad32-73011bd935a1"
+            }
+          ]
+        }
+      ],
+      "teacherId": "fa986cc6-31a3-4bbb-b2d6-9bfdb101e2a0",
+      "ratings": [
+        {
+          "userId": "mock-user-1",
+          "score": 5,
+          "comment": "Excellent course! Very clear explanations.",
+          "createdAt": "2025-11-30T23:30:26.300Z"
+        },
+        {
+          "userId": "mock-user-2",
+          "score": 4,
+          "comment": "Good content, but could use more diagrams.",
+          "createdAt": "2025-11-30T23:30:26.300Z"
+        }
+      ]
+    },
+    {
+      "id": "3d1ac1b1-265c-4ece-be61-b0435cc680f0",
+      "title": "Respiratory System Essentials",
+      "description": "A deep dive into how we breathe.",
+      "slug": "respiratory-essentials",
+      "category": "Respiratory",
+      "difficulty": "beginner",
+      "image": "/modules/respiratory.png",
+      "chapters": [
+        {
+          "id": "e59cee02-bd31-43d0-ba20-7663a80453c4",
+          "title": "Mechanics of Breathing",
+          "lessons": [
+            {
+              "id": "cfe62bc0-c7d3-4f6c-ad6d-04372f6d6ede",
+              "title": "Gas Exchange",
+              "slug": "gas-exchange",
+              "type": "article",
+              "content": "# Gas Exchange\n\nGas exchange is the delivery of oxygen...",
+              "moduleId": "3d1ac1b1-265c-4ece-be61-b0435cc680f0",
+              "chapterId": "e59cee02-bd31-43d0-ba20-7663a80453c4"
+            },
+            {
+              "id": "146b43e8-ece6-4af7-9a5e-9c5907ec91cd",
+              "title": "Respiratory Quiz",
+              "slug": "respiratory-quiz",
+              "type": "quiz",
+              "content": "[{\"question\":\"Where does gas exchange primarily occur?\",\"options\":[\"Trachea\",\"Bronchi\",\"Alveoli\",\"Larynx\"],\"correctAnswer\":2,\"explanation\":\"Alveoli are the tiny air sacs where gas exchange happens.\"}]",
+              "moduleId": "3d1ac1b1-265c-4ece-be61-b0435cc680f0",
+              "chapterId": "e59cee02-bd31-43d0-ba20-7663a80453c4"
+            }
+          ]
+        }
+      ],
+      "teacherId": "fa986cc6-31a3-4bbb-b2d6-9bfdb101e2a0",
+      "ratings": [
+        {
+          "userId": "mock-user-1",
+          "score": 5,
+          "comment": "Excellent course! Very clear explanations.",
+          "createdAt": "2025-11-30T23:30:26.301Z"
+        },
+        {
+          "userId": "mock-user-2",
+          "score": 4,
+          "comment": "Good content, but could use more diagrams.",
+          "createdAt": "2025-11-30T23:30:26.301Z"
+        }
+      ]
+    }
+  ],
+  "progress": []
+}

@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String
+  role      String   @default("student") // student, admin
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  progress  UserProgress[]
+}
+
+model Module {
+  id          String   @id @default(uuid())
+  title       String
+  description String
+  slug        String   @unique
+  imageUrl    String?
+  lessons     Lesson[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Lesson {
+  id        String   @id @default(uuid())
+  title     String
+  slug      String
+  type      String   // video, article, quiz
+  content   String   // URL for video, markdown for article, JSON for quiz
+  order     Int
+  moduleId  String
+  module    Module   @relation(fields: [moduleId], references: [id])
+  progress  UserProgress[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([moduleId, slug])
+}
+
+model UserProgress {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  lessonId  String
+  lesson    Lesson   @relation(fields: [lessonId], references: [id])
+  completed Boolean  @default(false)
+  score     Int?     // For quizzes
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, lessonId])
+}
